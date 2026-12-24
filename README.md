@@ -44,8 +44,11 @@ The domain pashter.com was assessed as the probable command-and-control (C&C) do
 ### Who - Who was involved? 
 
 Sender: bill.jobs@microapple.com (spoofed/suspicious sender address) 
+
 Recipient: themajoronearth@gmail.com 
+
 Reply-To Address: negeja3921@pashter.com 
+
 Identified Threat Actor: Pestero Negeja 
 
 ### What - What happened? 
