@@ -58,6 +58,9 @@ Identified Threat Actor: Pestero Negeja
 
 A malicious email was delivered to the recipient containing a fraudulent attachment. The email exhibited signs of spoofing and attempted to direct responses to a different email address. The attachment was disguised as a PDF but was actually a ZIP containing additional files. 
 
+<img width="1992" height="1090" alt="image" src="https://github.com/user-attachments/assets/109a7c3a-f5ed-4166-81a1-c90de64561f8" />
+
+
 ### When - When did this occur and is it still happening? 
 
 The email was sent on 26 January 2021 at 06:41:18 UTC 
@@ -68,7 +71,9 @@ There was no evidence that the activity was still ongoing at the time of analysi
 - Email communication channel. 
 - The email was delivered to the recipient's mailbox. 
 - The malicious attachment was analyzed within a controlled investigation environment. 
-- The attacker's reported location was identified as The Martian Colony, Beside Interplanetary Spaceport. 
+- The attacker's reported location was identified as The Martian Colony, Beside Interplanetary Spaceport.
+
+<img width="709" height="328" alt="image" src="https://github.com/user-attachments/assets/c7601143-5db7-4908-a32b-6177d7bbd532" />
 
 ### Why - Why did this happen? 
 
@@ -82,6 +87,8 @@ The available evidence suggests the intent was to deliver a threatening or malic
 - The Reply-To address differed from the From address. 
 - The attachment was presented as a PDF while actually being a ZIP. 
 - The ZIP contained multiple files, including a JPEG, PDF and Excel workbook containing encoded information used to reveal further attacker details. 
+
+<img width="1097" height="832" alt="image" src="https://github.com/user-attachments/assets/caaaabcc-933a-441a-a254-1f588b190644" />
 
 ## Recommendations 
 
@@ -100,17 +107,3 @@ The available evidence suggests the intent was to deliver a threatening or malic
 7) Search the environment for additional emails originating from the same sender or Reply-To address. 
 
 8) Educate users on recognizing spoofed emails and suspicious attachments. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
