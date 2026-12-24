@@ -16,12 +16,15 @@
 | Email Authentication           | SPF Failed                                             |
 | Email Service        | emkei.cz                                             |
 | Extracted Files          | Daughterscrown (JPEG), GoodJobMajor (PDF), money.xlsx (Excel)                                                |
+| Host           | Not identified                                             |
+| Possible Malware Family        | Not identified                                             |
+| SHA256 Hash          | Not calculated                                                |
 
 ## Investigation Summary
 
 The investigation identified a suspicious email sent from bill.jobs@microapple.com to themajoronearth@gmail.com with the subject "A Hope to CoCanDa".   
 
-Analysis of the email headers revealed that SPF authentication failed, indicating that the receiving mail server couldn't prove the sender wasn't an imposter.  
+Analysis of the email headers revealed that SPF authentication failed, indicating that the sending mail server's IP address was not authorised to send emails on behalf of microapple.com.  
 
 The email also contained a discrepancy between the From address and the Reply-To address, which is a common indicator of phishing or spoofing activity.  
 
@@ -37,7 +40,7 @@ Additional analysis of the Excel workbook revealed Base64-encoded data.
 
 Metadata examination using ExifTool identified the actor's name as Pestero Negeja. The investigation also identified the location associated with the attacker as "The Martian Colony, Beside Interplanetary Spaceport."  
 
-The domain pashter.com was assessed as the probable command-and-control (C&C) domain associated with the attacker. 
+The domain pashter.com was identified in the Reply-To address and is considered a suspicious domain.
 
 ## Who, What, When, Where, Why, How 
 
@@ -64,7 +67,7 @@ A malicious email was delivered to the recipient containing a fraudulent attachm
 ### When - When did this occur and is it still happening? 
 
 The email was sent on 26 January 2021 at 06:41:18 UTC 
-There was no evidence that the activity was still ongoing at the time of analysis. 
+The available investigation evidence does not establish whether the activity continued after the reported email.
 
 ### Where - Where in the environment did this happen? 
 
