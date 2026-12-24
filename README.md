@@ -51,6 +51,9 @@ Reply-To Address: negeja3921@pashter.com
 
 Identified Threat Actor: Pestero Negeja 
 
+<img width="2175" height="808" alt="image" src="https://github.com/user-attachments/assets/8f9b130d-aa57-49d9-83a4-4484aee91b66" />
+
+
 ### What - What happened? 
 
 A malicious email was delivered to the recipient containing a fraudulent attachment. The email exhibited signs of spoofing and attempted to direct responses to a different email address. The attachment was disguised as a PDF but was actually a ZIP containing additional files. 
